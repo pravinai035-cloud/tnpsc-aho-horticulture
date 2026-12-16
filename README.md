@@ -91,3 +91,10 @@ After completing repository analysis, wait for:
 ## ChatGPT progress synchronization
 
 See docs/CHATGPT_GITHUB_SYNC.md, docs/API_SETUP.md, docs/SECURITY.md and docs/PROGRESS_UPDATE_FORMAT.md. The Custom GPT Action specification is docs/openapi/chatgpt-progress-sync.openapi.json. Submit confirmed study outcomes to the authenticated GitHub Contents API inbox on automation/full-preparation-system; GitHub Actions validates and commits the records. Configure the fine-grained PAT in GPT Action Authentication settings. The daily consistency refresh is configured in progress-sync.yml; GitHub scheduled workflows run only from the default branch, so the schedule becomes active only after this workflow is merged into the default branch. Push-triggered sync on the feature branch works without modifying main.
+
+
+## Personal ChatGPT progress workflow
+
+For ordinary personal ChatGPT conversations, use `docs/PERSONAL_CHATGPT_PROGRESS_WORKFLOW.md`. When the student says **“Save today's study progress”**, ChatGPT must read `prompts/CURRENT_STATUS.md`, map confirmed study to Code 432 topic IDs, show proposed changes, obtain explicit approval, and only then write to `automation/personal-chatgpt-progress-sync`. The confirmation-gated processor is `automation/personal_chatgpt_sync.py`. Question-level MCQ evidence is stored in `progress/MCQ_ANSWERS.csv`.
+
+This is a user-initiated conversation workflow, not an always-on background trigger. It does not modify `main`. See the workflow document for exact payload fields, verification steps and personal ChatGPT limitations.

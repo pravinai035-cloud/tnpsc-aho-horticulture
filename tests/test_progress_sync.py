@@ -26,7 +26,7 @@ class SyncTests(unittest.TestCase):
   for code in ("201","401","403","409","422"):self.assertIn(code,op["responses"])
  def test_workflow_serializes_concurrent_runs(self):
   workflow=(Path(__file__).resolve().parents[1]/".github/workflows/progress-sync.yml").read_text()
-  self.assertIn("group: aho-progress-sync",workflow)
+  self.assertIn("group: aho-personal-chatgpt-progress-sync",workflow)
   self.assertIn("cancel-in-progress: false",workflow)
  def test_valid_update(self):
   self.assertEqual(process(self.payload,self.root)["status"],"success")

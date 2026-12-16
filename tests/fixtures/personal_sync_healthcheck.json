@@ -1,0 +1,5 @@
+{
+  "kind": "healthcheck",
+  "update_id": "healthcheck-personal-sync-20261217",
+  "purpose": "Non-mutating integration test only; not a student study session."
+}
