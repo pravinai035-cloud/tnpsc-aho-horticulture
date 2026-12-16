@@ -36,7 +36,7 @@ def generate(root=ROOT):
  for x in mcqs:L.append("- {}: {}/{} ({}%) — {}".format(x.get("test_id","Unknown"),x.get("correct","Unknown"),x.get("question_count","Unknown"),x.get("accuracy_percent","Unknown"),x.get("date","Unknown")))
  L += ["","## 10. Weak topics",""]
  if weak:L += ["- {} — {}".format(t,next((x[2] for x in topics if x[0]==t),"Unknown")) for t in sorted(weak)]
- else:L.append("- Unknown for legacy test: three incorrect question IDs were not retained; no weak topics inferred.")
+ else:L.append("- None confirmed for the new preparation cycle; historical notes remain in the pre-reset archive.")
  L += ["","## 11. Revision history","","| Date | Topic | Reason | Status | Update ID |","|---|---|---|---|---|"]
  for x in revs:L.append("| {} | {} | {} | {} | {} |".format(x.get("date",""),x.get("topic_id",""),x.get("reason",""),x.get("status",""),x.get("source_update_id","")))
  if not revs:L.append("| Unknown | Unknown | No verified revision events | Unknown | Unknown |")
