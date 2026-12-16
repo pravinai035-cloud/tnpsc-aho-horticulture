@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "tests": [
+    {
+      "test_id": "LEGACY-001",
+      "date": "legacy-record",
+      "question_count": 25,
+      "score": 22,
+      "accuracy_percent": 88,
+      "correct": 22,
+      "incorrect": 3,
+      "unanswered": 0,
+      "question_level_answers": null,
+      "note": "Legacy aggregate only; individual incorrect question numbers were not verified."
+    }
+  ]
+}
