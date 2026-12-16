@@ -1,7 +1,5 @@
 # Weak Topics
 
-No topic-level weaknesses have been verified from the legacy record.
+No topic-level weaknesses have been confirmed for the new preparation cycle.
 
-The historical 22/25 test has three incorrect answers, but the question numbers and associated topics are not recorded. Do not infer weak topics from the aggregate score alone.
-
-Add a topic here only after reviewing question-level evaluation evidence.
+Pre-reset weakness records are preserved in `archive/2026-12-17-pre-reset/WEAK_TOPICS.md`.
