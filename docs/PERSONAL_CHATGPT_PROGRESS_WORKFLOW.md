@@ -52,10 +52,10 @@ When the student says **“Save today's study progress”**, ChatGPT must:
   "summary": "Only confirmed facts from the session.",
   "mcq": {
     "test_id": "test-YYYYMMDD-uniqueid",
-    "question_count": 25,
-    "correct": 20,
-    "incorrect": 4,
-    "unanswered": 1,
+    "question_count": 2,
+    "correct": 1,
+    "incorrect": 1,
+    "unanswered": 0,
     "weak_topic_ids": ["U01-003"]
   },
   "weak_topic_ids": ["U01-003"],
