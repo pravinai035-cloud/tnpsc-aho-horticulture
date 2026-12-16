@@ -1,0 +1,35 @@
+name: Validate AHO preparation records
+
+on:
+  push:
+    branches: ["main", "automation/**"]
+    paths:
+      - "syllabus/**"
+      - "progress/**"
+      - "tests/**"
+      - "automation/**"
+      - ".github/workflows/**"
+  pull_request:
+    paths:
+      - "syllabus/**"
+      - "progress/**"
+      - "tests/**"
+      - "automation/**"
+      - ".github/workflows/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate syllabus and progress
+        run: |
+          python automation/validate_syllabus.py
+          python automation/generate_dashboard.py
