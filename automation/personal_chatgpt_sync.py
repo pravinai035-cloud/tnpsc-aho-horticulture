@@ -1,41 +1,33 @@
 #!/usr/bin/env python3
-"""Confirmation-gated entry point for personal ChatGPT study updates.
-
-The caller must obtain explicit student confirmation before submitting a study
-payload. A healthcheck is deliberately non-mutating and is used for integration
-tests; it never creates a study event or changes completion.
-"""
+"""Confirmation-gated entry point for personal ChatGPT study updates."""
+import csv
 import json
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STATUS_PATH = ROOT / "prompts" / "CURRENT_STATUS.md"
 
 
-def load_current_status():
-    # Mandatory read-before-write guard. Status is a snapshot; canonical
-    # topic history remains progress/TOPIC_COMPLETION.csv.
-    if not STATUS_PATH.is_file():
-        raise ValueError("prompts/CURRENT_STATUS.md is missing; refusing update")
-    text = STATUS_PATH.read_text(encoding="utf-8")
-    if "Code 432" not in text:
-        raise ValueError("CURRENT_STATUS is not the expected Code 432 status")
-    return text
-
-
-def validate_mcq_answers(payload, root):
+def validate_mcq_answers(payload, root, topics):
     mcq = payload.get("mcq")
     if mcq is None:
         return []
     answers = mcq.get("answers")
     if not isinstance(answers, list) or len(answers) != mcq.get("question_count"):
         raise ValueError("MCQ requires one answer record per question")
+    existing_path = root / "progress" / "MCQ_ANSWERS.csv"
+    if existing_path.exists():
+        with existing_path.open(newline="", encoding="utf-8") as stream:
+            existing = list(csv.DictReader(stream))
+        if any(row.get("test_id") == mcq.get("test_id") for row in existing):
+            raise ValueError("Duplicate MCQ answer test_id")
     rows = []
     seen = set()
     correct = incorrect = unanswered = 0
     for item in answers:
+        if not isinstance(item, dict):
+            raise ValueError("Each MCQ answer must be an object")
         number = item.get("question_no")
         topic_id = item.get("topic_id")
         selected = item.get("selected_answer", "")
@@ -44,8 +36,8 @@ def validate_mcq_answers(payload, root):
         if type(number) is not int or number < 1 or number > len(answers) or number in seen:
             raise ValueError("MCQ question_no values must be unique and sequential")
         seen.add(number)
-        if not isinstance(topic_id, str) or not re.fullmatch(r"U(?:0[1-9]|10)-[0-9]{3}", topic_id):
-            raise ValueError("Each MCQ answer requires a Code 432 topic_id")
+        if topic_id not in topics:
+            raise ValueError("Each MCQ answer requires a valid Code 432 topic_id")
         if not isinstance(question, str) or not question.strip():
             raise ValueError("Each MCQ answer requires question_text")
         if answer not in ("A", "B", "C", "D") or selected not in ("", "A", "B", "C", "D"):
@@ -82,12 +74,8 @@ def append_mcq_answers(rows, root):
               "question_text", "selected_answer", "correct_answer", "result"]
     existing = []
     if path.exists():
-        import csv
         with path.open(newline="", encoding="utf-8") as stream:
             existing = list(csv.DictReader(stream))
-    if any(row.get("test_id") == rows[0]["test_id"] for row in existing):
-        raise ValueError("Duplicate MCQ answer test_id")
-    import csv
     with path.open("w", newline="", encoding="utf-8") as stream:
         writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
@@ -107,6 +95,8 @@ def validate_confirmation(payload):
     if not isinstance(updates, list) or not updates:
         raise ValueError("topic_updates must be non-empty")
     for item in updates:
+        if not isinstance(item, dict):
+            raise ValueError("Each topic update must be an object")
         if item.get("status") not in ("In Progress", "Completed"):
             raise ValueError("Study updates must be In Progress or Completed")
         if item["status"] == "Completed" and item.get("completion_confirmed") is not True:
@@ -114,8 +104,11 @@ def validate_confirmation(payload):
 
 
 def process(payload, root=ROOT):
-    # Read the latest status on every invocation, including healthchecks.
-    status_text = (root / "prompts" / "CURRENT_STATUS.md").read_text(encoding="utf-8")
+    # Mandatory read-before-write: inspect the latest status for every request.
+    status_path = root / "prompts" / "CURRENT_STATUS.md"
+    if not status_path.is_file():
+        raise ValueError("prompts/CURRENT_STATUS.md is missing; refusing update")
+    status_text = status_path.read_text(encoding="utf-8")
     if "Code 432" not in status_text:
         raise ValueError("CURRENT_STATUS is not the expected Code 432 status")
     validate_confirmation(payload)
@@ -127,8 +120,13 @@ def process(payload, root=ROOT):
             "progress_changed": False,
         }
     sys.path.insert(0, str(root / "automation"))
-    from progress_sync import process as apply_confirmed_update
-    return apply_confirmed_update(payload, root=root)
+    from progress_sync import catalog, process as apply_confirmed_update
+    _, topics = catalog(root)
+    answer_rows = validate_mcq_answers(payload, root, topics)
+    result = apply_confirmed_update(payload, root=root)
+    if result.get("status") == "success":
+        append_mcq_answers(answer_rows, root)
+    return result
 
 
 if __name__ == "__main__":
