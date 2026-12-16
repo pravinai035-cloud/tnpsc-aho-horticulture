@@ -1,2 +1,1 @@
 test_id,date,topic_ids,question_count,correct,incorrect,unanswered,score,accuracy_percent,weak_topic_ids,source_notes
-LEGACY-001,legacy-record,U01-001;U01-002,25,22,3,0,22,88,,Legacy score from prompts/CURRENT_STATUS.md; question-level errors not available
