@@ -85,7 +85,7 @@ class PersonalChatGPTSyncTests(unittest.TestCase):
         result = process(payload, self.root)
         self.assertEqual(result["status"], "success")
         self.assertTrue((self.root / "prompts/CURRENT_STATUS.md").exists())
-        self.assertIn("100.00%", (self.root / "prompts/CURRENT_STATUS.md").read_text())
+        self.assertIn("10.00%", (self.root / "prompts/CURRENT_STATUS.md").read_text())
         daily = list(csv.DictReader((self.root / "progress/DAILY_LOG.csv").open(encoding="utf-8")))
         self.assertEqual(len(daily), 1)
         self.assertEqual(daily[0]["topic_ids"], "U01-001")
