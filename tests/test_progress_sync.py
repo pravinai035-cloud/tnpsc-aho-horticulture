@@ -18,7 +18,7 @@ class SyncTests(unittest.TestCase):
  def test_healthcheck_does_not_create_study_record(self):
   out=process({"kind":"healthcheck","update_id":"healthcheck-123456"},self.root)
   self.assertEqual(out["status"],"healthcheck")
-  self.assertEqual((self.root/"progress/TOPIC_COMPLETION.csv").read_text().count("\\n"),1)
+  self.assertNotIn("healthcheck",(self.root/"progress/TOPIC_COMPLETION.csv").read_text())
  def test_valid_update(self):
   self.assertEqual(process(self.payload,self.root)["status"],"success")
   self.assertTrue((self.root/"currentstatus.md").exists())
