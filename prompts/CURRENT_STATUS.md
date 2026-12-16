@@ -1,25 +1,24 @@
 # TNPSC AHO — Current Study Status
 
-Last updated: 2026-12-17 (UTC; reset baseline)
+Last updated: 2026-12-16T19:49:50+00:00 (UTC)
 
 ## 1. Student preparation overview
 
 - Student name: Unknown
 - Examination: TNPSC Assistant Horticultural Officer (AHO)
-- Subject: Horticulture
 - Standard: Diploma Standard; Code 432
 - Preparation day: Unknown
-- Overall preparation: 0.76% (1/131 syllabus topics completed)
+- Overall preparation: 0.76%
 - Overall status: In Progress
 
 ## 2. TNPSC Code 432 syllabus information
 
-- Official source: https://www.tnpsc.gov.in/static_pdf/syllabus/HORTI_DIPLOMA_STD.pdf
-- Ten units; official PDF is authoritative. The repository database is a tracking index.
+- Official syllabus: https://www.tnpsc.gov.in/static_pdf/syllabus/HORTI_DIPLOMA_STD.pdf
+- Official units: 10. Detailed authority is the TNPSC PDF; database is a tracking index.
 
 ## 3. All 10 syllabus units
 
-| Unit | Official title | Status | Completed / total |
+| Unit | Title | Status | Completed / total |
 |---|---|---|---:|
 | U01 | Basic Horticulture and Plant Propagation | In Progress | 1/21 |
 | U02 | Soil and Fertility, Irrigation and Weed Management | Not Started | 0/14 |
@@ -310,40 +309,42 @@ Last updated: 2026-12-17 (UTC; reset baseline)
 
 ## 8. Daily study log
 
-- Structured daily study entries: Unknown.
-- Historical study dates and duration: Unknown.
+| Date | Session | Topic IDs | Activity | Notes |
+|---|---|---|---|---|
+| Unknown | Unknown | Unknown | No verified structured log | Unknown |
 
 ## 9. MCQ performance summary
 
-- Tests: 1 (historical)
+- Tests: 1
 - Questions: 25
 - Correct: 22
 - Incorrect: 3
 - Unanswered: 0
-- Score: 22/25 (88%)
-- Incorrect question IDs: Unknown.
-- Cumulative accuracy: 88.00% (historical aggregate)
+- Cumulative accuracy: 88.00%
+- LEGACY-001: 22/25 (88%) — legacy-record
 
 ## 10. Weak topics
 
-- Unknown. The three incorrect question IDs were not retained; no weak topics are inferred.
+- Unknown for legacy test: three incorrect question IDs were not retained; no weak topics inferred.
 
 ## 11. Revision history
 
-- Structured revision events: Unknown.
+| Date | Topic | Reason | Status | Update ID |
+|---|---|---|---|---|
+| Unknown | Unknown | No verified revision events | Unknown | Unknown |
 
 ## Verified legacy details preserved
 
 - Definition and origin of horticulture: previously recorded Completed.
 - Scope and branches of horticulture: previously recorded Completed.
-- Nutrition/health completed subtopics: vitamin sources and functions; mineral sources and functions; dietary fibre and carbohydrates; protein and antioxidant sources.
-- Nutrition/health pending subtopics: nutritional deficiency disorders; health benefits of horticultural crops; nutritional importance of individual crops; food and nutritional security.
+- Nutrition/health completed: vitamin sources/functions; mineral sources/functions; dietary fibre/carbohydrates; protein/antioxidant sources.
+- Nutrition/health pending: nutritional deficiency disorders; health benefits of horticultural crops; nutritional importance of individual crops; food and nutritional security.
+- Historical MCQ: 22/25 (88%); one test; three incorrect question IDs and topic mapping: Unknown.
 - Economic, industrial and environmental importance; importance in India and Tamil Nadu: previously pending.
 - Next recorded starting point: Nutritional Deficiency Disorders.
 
 ## Data integrity
 
-- Allowed statuses: Not Started, In Progress, Completed.
-- Structured legacy status mapping: U01-001 Completed; U01-002 In Progress; U01-003 Not Started. All other syllabus topics remain Not Started until confirmed.
-- Unit completion is derived from child topics. Partial topics do not count as completed.
-- Unknown information remains explicitly Unknown.
+- Displayed states: Not Started, In Progress, Completed.
+- Unit status is derived from all child topics; only Completed topics count toward overall percentage.
+- Unknown information remains Unknown; partial topics do not count as complete.
