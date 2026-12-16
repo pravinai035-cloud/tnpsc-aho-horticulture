@@ -46,6 +46,12 @@ def process(p,root=ROOT):
  ev=root/"progress/SYNC_EVENTS.jsonl"
  old=[json.loads(x) for x in ev.read_text(encoding="utf-8").splitlines() if x.strip()] if ev.exists() else []
  if any(x.get("update_id")==p["update_id"] for x in old):return {"status":"duplicate","update_id":p["update_id"]}
+ m=p.get("mcq")
+ if m:
+  if not isinstance(m.get("test_id"),str) or not re.fullmatch(r"[A-Za-z0-9_-]{1,80}",m["test_id"]):raise ValueError("Invalid MCQ test_id")
+  mp=root/"progress/MCQ_HISTORY.csv";existing_mcq=read_csv(mp)
+  if any(r.get("test_id")==m["test_id"] for r in existing_mcq):raise ValueError("Duplicate MCQ test_id")
+  if any(t not in topics for t in m.get("topic_ids",[])):raise ValueError("Unknown MCQ topic_id")
  cp=root/"progress/TOPIC_COMPLETION.csv";rows=read_csv(cp);fields=list(rows[0]) if rows else ["topic_id","unit_id","topic","status","confirmed_on","notes"]
  for x in p["topic_updates"]:
   unit,name=topics[x["topic_id"]]
