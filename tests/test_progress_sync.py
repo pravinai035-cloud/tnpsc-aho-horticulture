@@ -46,5 +46,6 @@ class SyncTests(unittest.TestCase):
   process(p,self.root);self.assertIn("80.00",(self.root/"progress/MCQ_HISTORY.csv").read_text())
  def test_sequential_sessions_preserve_history(self):
   process(self.payload,self.root);p=dict(self.payload);p["update_id"]="session-87654321";p["topic_updates"]=[{"topic_id":"U01-002","status":"In Progress"}];process(p,self.root)
-  self.assertEqual(len(list(csv.DictReader((self.root/"progress/DAILY_LOG.csv").open()))),2)\n  self.assertIn("Sync ID: session-12345678",(self.root/"progress/DAILY_LOG.csv").read_text())
+  self.assertEqual(len(list(csv.DictReader((self.root/"progress/DAILY_LOG.csv").open()))),2)
+  self.assertIn("Sync ID: session-12345678",(self.root/"progress/DAILY_LOG.csv").read_text())
 if __name__=="__main__":unittest.main()
