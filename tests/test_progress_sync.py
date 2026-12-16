@@ -15,6 +15,10 @@ class SyncTests(unittest.TestCase):
   (self.root/"progress/REVISION_LOG.csv").write_text("revision_id,date,topic_id,reason,status,source_update_id\n")
   self.payload={"update_id":"session-12345678","study_date":"2026-12-17","topic_updates":[{"topic_id":"U01-001","status":"Completed"}]}
  def tearDown(self):self.temp.cleanup()
+ def test_healthcheck_does_not_create_study_record(self):
+  out=process({"kind":"healthcheck","update_id":"healthcheck-123456"},self.root)
+  self.assertEqual(out["status"],"healthcheck")
+  self.assertEqual((self.root/"progress/TOPIC_COMPLETION.csv").read_text().count("\\n"),1)
  def test_valid_update(self):
   self.assertEqual(process(self.payload,self.root)["status"],"success")
   self.assertTrue((self.root/"currentstatus.md").exists())
