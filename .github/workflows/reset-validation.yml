@@ -1,0 +1,24 @@
+name: Validate full preparation reset
+on:
+  push:
+    branches: ["automation/full-progress-reset"]
+  pull_request:
+    branches: ["main"]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run repository tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate all syllabus topics and progress records
+        run: python automation/validate_syllabus.py
+      - name: Regenerate dashboard and current status
+        run: |
+          python automation/generate_dashboard.py
+          python automation/sync_current_status.py

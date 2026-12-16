@@ -1,0 +1,4 @@
+topic_id,unit_id,topic,status,confirmed_on,notes
+U01-001,U01,Horticulture: definition scope and importance,completed,legacy-record,Previously recorded in prompts/CURRENT_STATUS.md; preserve as historical baseline
+U01-002,U01,Division and classification of horticultural crops,partial,legacy-record,Branches recorded complete; other division/classification details require reconciliation
+U01-003,U01,Horticultural zones in India and Tamil Nadu,pending,,Not yet confirmed

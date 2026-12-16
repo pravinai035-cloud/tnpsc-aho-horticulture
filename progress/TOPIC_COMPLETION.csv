@@ -1,4 +1,132 @@
 topic_id,unit_id,topic,status,confirmed_on,notes
-U01-001,U01,Horticulture: definition scope and importance,completed,legacy-record,Previously recorded in prompts/CURRENT_STATUS.md; preserve as historical baseline
-U01-002,U01,Division and classification of horticultural crops,partial,legacy-record,Branches recorded complete; other division/classification details require reconciliation
-U01-003,U01,Horticultural zones in India and Tamil Nadu,pending,,Not yet confirmed
+U01-001,U01,"Horticulture: definition, scope and importance",pending,,New preparation baseline; no completion carried forward
+U01-002,U01,"Division and classification of horticultural crops",pending,,New preparation baseline; no completion carried forward
+U01-003,U01,"Horticultural zones in India and Tamil Nadu",pending,,New preparation baseline; no completion carried forward
+U01-004,U01,"Cropping systems and precision farming",pending,,New preparation baseline; no completion carried forward
+U01-005,U01,"Planting systems, HDP and UHDP",pending,,New preparation baseline; no completion carried forward
+U01-006,U01,"Irrigation systems and nutrient application methods",pending,,New preparation baseline; no completion carried forward
+U01-007,U01,"Weed management",pending,,New preparation baseline; no completion carried forward
+U01-008,U01,"Training and pruning systems",pending,,New preparation baseline; no completion carried forward
+U01-009,U01,"Special horticultural practices",pending,,New preparation baseline; no completion carried forward
+U01-010,U01,"Maturity indices, harvesting, pre-cooling, packaging and storage",pending,,New preparation baseline; no completion carried forward
+U01-011,U01,"Protected cultivation",pending,,New preparation baseline; no completion carried forward
+U01-012,U01,"Propagation tools, implements, media and containers",pending,,New preparation baseline; no completion carried forward
+U01-013,U01,"Nursery beds, seed treatment and sowing",pending,,New preparation baseline; no completion carried forward
+U01-014,U01,"Pro-tray nursery and seedling production",pending,,New preparation baseline; no completion carried forward
+U01-015,U01,"Potting, depotting and repotting",pending,,New preparation baseline; no completion carried forward
+U01-016,U01,"Asexual propagation: cuttings, layering, grafting and budding",pending,,New preparation baseline; no completion carried forward
+U01-017,U01,"Propagation structures, mist chamber and shade net",pending,,New preparation baseline; no completion carried forward
+U01-018,U01,"Hardening, maintenance and polyhouse",pending,,New preparation baseline; no completion carried forward
+U01-019,U01,"Growth regulators in propagation",pending,,New preparation baseline; no completion carried forward
+U01-020,U01,"Nursery nutrient management and plant protection",pending,,New preparation baseline; no completion carried forward
+U01-021,U01,"Nursery records, maintenance, act and certification",pending,,New preparation baseline; no completion carried forward
+U02-001,U02,"Soil types and physical and chemical properties",pending,,New preparation baseline; no completion carried forward
+U02-002,U02,"Soil organic matter",pending,,New preparation baseline; no completion carried forward
+U02-003,U02,"Essential plant nutrients: major, secondary and micronutrients",pending,,New preparation baseline; no completion carried forward
+U02-004,U02,"Manures and fertilizer classes and reactions in soil",pending,,New preparation baseline; no completion carried forward
+U02-005,U02,"Soil fertility and integrated nutrient management",pending,,New preparation baseline; no completion carried forward
+U02-006,U02,"Soil Health Card",pending,,New preparation baseline; no completion carried forward
+U02-007,U02,"Acid, saline and alkaline soils: reclamation and management",pending,,New preparation baseline; no completion carried forward
+U02-008,U02,"Rootstocks for problem soils",pending,,New preparation baseline; no completion carried forward
+U02-009,U02,"Irrigation water sources and critical crop-water stages",pending,,New preparation baseline; no completion carried forward
+U02-010,U02,"Irrigation scheduling and fertigation",pending,,New preparation baseline; no completion carried forward
+U02-011,U02,"Irrigation methods and water conservation",pending,,New preparation baseline; no completion carried forward
+U02-012,U02,"Weed identification and study",pending,,New preparation baseline; no completion carried forward
+U02-013,U02,"Weed-control methods and herbicides",pending,,New preparation baseline; no completion carried forward
+U02-014,U02,"Integrated weed management",pending,,New preparation baseline; no completion carried forward
+U03-001,U03,"Fruit production in Tamil Nadu and orchard layout",pending,,New preparation baseline; no completion carried forward
+U03-002,U03,"Tropical fruits: mango, banana, grapes, papaya, sapota, guava, acid lime, jackfruit and dragon fruit",pending,,New preparation baseline; no completion carried forward
+U03-003,U03,"Subtropical and temperate fruits: pineapple, avocado, mandarin, apple, pear, plum and strawberry",pending,,New preparation baseline; no completion carried forward
+U03-004,U03,"Fruit crop propagation, varieties, climate, soil and production practices",pending,,New preparation baseline; no completion carried forward
+U03-005,U03,"Fruit training, pruning, growth regulators and maturity standards",pending,,New preparation baseline; no completion carried forward
+U03-006,U03,"Fruit harvest, post-harvest handling, grading, packing, storage and value addition",pending,,New preparation baseline; no completion carried forward
+U03-007,U03,"HDP/UHDP, top working, double working and orchard rejuvenation",pending,,New preparation baseline; no completion carried forward
+U03-008,U03,"Organic fruit production, certification and GAP",pending,,New preparation baseline; no completion carried forward
+U03-009,U03,"Dryland horticulture zones, crops and production practices",pending,,New preparation baseline; no completion carried forward
+U03-010,U03,"Dryland crop handling: aonla, custard apple, pomegranate, ber, jamun, Manila tamarind and wood apple",pending,,New preparation baseline; no completion carried forward
+U03-011,U03,"Soil/moisture conservation and antitranspirants",pending,,New preparation baseline; no completion carried forward
+U03-012,U03,"Vegetable cultivation in Tamil Nadu and garden types",pending,,New preparation baseline; no completion carried forward
+U03-013,U03,"Vegetable crop varieties, seed rate, sowing and nursery/pro-tray practices",pending,,New preparation baseline; no completion carried forward
+U03-014,U03,"Vegetable transplanting, manuring, irrigation and fertigation",pending,,New preparation baseline; no completion carried forward
+U03-015,U03,"Nutrient deficiencies and corrective measures; growth regulators",pending,,New preparation baseline; no completion carried forward
+U03-016,U03,"Training, staking, pruning and physiological disorders",pending,,New preparation baseline; no completion carried forward
+U03-017,U03,"Maturity, harvest, grading, sorting, packing, storage and yield of listed vegetables",pending,,New preparation baseline; no completion carried forward
+U04-001,U04,"Commercial loose flowers and production: rose, jasmine, tuberose, chrysanthemum, marigold, crossandra, celosia, nerium and gomphrena",pending,,New preparation baseline; no completion carried forward
+U04-002,U04,"Floral concrete and pigment extraction",pending,,New preparation baseline; no completion carried forward
+U04-003,U04,"Protected cut-flower production and listed cut-flower crops",pending,,New preparation baseline; no completion carried forward
+U04-004,U04,"Fillers and foliage crops",pending,,New preparation baseline; no completion carried forward
+U04-005,U04,"Cut-flower post-harvest management, decoration, bouquets and dry flowers",pending,,New preparation baseline; no completion carried forward
+U04-006,U04,"Grading, packing, marketing and Tamil Nadu flower auction centres",pending,,New preparation baseline; no completion carried forward
+U04-007,U04,"Ornamental gardening, landscaping and nursery business",pending,,New preparation baseline; no completion carried forward
+U04-008,U04,"Garden principles, styles, types, components and adornments",pending,,New preparation baseline; no completion carried forward
+U04-009,U04,"Planting and maintenance of ornamental plant groups",pending,,New preparation baseline; no completion carried forward
+U04-010,U04,"Special gardens: sunken, roof, rock and vertical gardens",pending,,New preparation baseline; no completion carried forward
+U04-011,U04,"Bonsai, lawns and sports turf",pending,,New preparation baseline; no completion carried forward
+U04-012,U04,"Flower arrangements and dry-flower making",pending,,New preparation baseline; no completion carried forward
+U05-001,U05,"Spice crops in Tamil Nadu and production of pepper, cardamom, turmeric, ginger, clove, nutmeg, cinnamon, tamarind, curry leaf and coriander",pending,,New preparation baseline; no completion carried forward
+U05-002,U05,"Spice harvesting, processing, grading, packing, organic farming and GAP",pending,,New preparation baseline; no completion carried forward
+U05-003,U05,"Plantation crops in Tamil Nadu: tea, coffee, rubber, cocoa, cashew, coconut, arecanut, oil palm and palmyrah",pending,,New preparation baseline; no completion carried forward
+U05-004,U05,"Plantation crop cultural operations, harvest, processing, grading, packing, organic farming and GAP",pending,,New preparation baseline; no completion carried forward
+U05-005,U05,"Medicinal and aromatic plants: importance, area, production and contract farming",pending,,New preparation baseline; no completion carried forward
+U05-006,U05,"Medicinal crop production: glory lily, coleus, senna, periwinkle, gymnema, ashwagandha, phyllanthus, kalmegh and aloe vera",pending,,New preparation baseline; no completion carried forward
+U05-007,U05,"Aromatic crop production: Japanese mint, rosemary, lemon grass, citronella, palmarosa, vettiver, geranium, patchouli and basil",pending,,New preparation baseline; no completion carried forward
+U06-001,U06,"Pest categories, management principles and components",pending,,New preparation baseline; no completion carried forward
+U06-002,U06,"Natural enemies and integrated pest management",pending,,New preparation baseline; no completion carried forward
+U06-003,U06,"Pest traps and management of chewing insects, borers and sap feeders",pending,,New preparation baseline; no completion carried forward
+U06-004,U06,"Storage and polyhouse pest management",pending,,New preparation baseline; no completion carried forward
+U06-005,U06,"Plant-parasitic nematodes",pending,,New preparation baseline; no completion carried forward
+U06-006,U06,"Plant disease etiology, symptoms and integrated management",pending,,New preparation baseline; no completion carried forward
+U06-007,U06,"Important fruit crop pests and diseases",pending,,New preparation baseline; no completion carried forward
+U06-008,U06,"Important vegetable crop pests and diseases",pending,,New preparation baseline; no completion carried forward
+U06-009,U06,"Important spice and condiment crop pests and diseases",pending,,New preparation baseline; no completion carried forward
+U06-010,U06,"Important plantation crop pests and diseases",pending,,New preparation baseline; no completion carried forward
+U06-011,U06,"Important flower crop pests and diseases",pending,,New preparation baseline; no completion carried forward
+U06-012,U06,"Important medicinal plant pests and diseases",pending,,New preparation baseline; no completion carried forward
+U07-001,U07,"Scope and importance of post-harvest technology",pending,,New preparation baseline; no completion carried forward
+U07-002,U07,"Washing, grading, sorting, pre-cooling and pre-treatments",pending,,New preparation baseline; no completion carried forward
+U07-003,U07,"Blanching and peeling methods",pending,,New preparation baseline; no completion carried forward
+U07-004,U07,"Dehydration and canning",pending,,New preparation baseline; no completion carried forward
+U07-005,U07,"Thermal and low-temperature processing",pending,,New preparation baseline; no completion carried forward
+U07-006,U07,"Cold storage and controlled/modified atmosphere storage",pending,,New preparation baseline; no completion carried forward
+U07-007,U07,"Refrigerated transport, ripening chambers and packaging",pending,,New preparation baseline; no completion carried forward
+U07-008,U07,"Fruit products: jam, jelly, squash, RTS and candy",pending,,New preparation baseline; no completion carried forward
+U07-009,U07,"Vegetable products: pickle, chutney, sauce and ketchup",pending,,New preparation baseline; no completion carried forward
+U07-010,U07,"Spice oleoresins, masala powders and mixes",pending,,New preparation baseline; no completion carried forward
+U07-011,U07,"Food safety and quality standards: AGMARK, BIS, FSSAI, HACCP, Codex and ISO",pending,,New preparation baseline; no completion carried forward
+U08-001,U08,"Livestock and poultry significance and production systems",pending,,New preparation baseline; no completion carried forward
+U08-002,U08,"Cattle breeds, artificial insemination, housing, feed and fodder",pending,,New preparation baseline; no completion carried forward
+U08-003,U08,"Cattle diseases and management",pending,,New preparation baseline; no completion carried forward
+U08-004,U08,"Sheep and goat breeds, economic traits and rearing systems",pending,,New preparation baseline; no completion carried forward
+U08-005,U08,"Sheep/goat housing, nutrition, diseases and parasite control",pending,,New preparation baseline; no completion carried forward
+U08-006,U08,"Commercial layer, broiler and backyard poultry",pending,,New preparation baseline; no completion carried forward
+U08-007,U08,"Poultry housing, brooding, deep-litter and cage systems",pending,,New preparation baseline; no completion carried forward
+U08-008,U08,"Poultry nutrition by growth/production stage",pending,,New preparation baseline; no completion carried forward
+U08-009,U08,"Poultry diseases, causative organisms, symptoms, vaccination and prevention",pending,,New preparation baseline; no completion carried forward
+U09-001,U09,"Seed production principles: varieties, hybrids, emasculation and pollination",pending,,New preparation baseline; no completion carried forward
+U09-002,U09,"Isolation distance, rouging and planting ratio",pending,,New preparation baseline; no completion carried forward
+U09-003,U09,"Seed production techniques for listed vegetable crops",pending,,New preparation baseline; no completion carried forward
+U09-004,U09,"Seed extraction, processing, treatment, packaging and storage",pending,,New preparation baseline; no completion carried forward
+U09-005,U09,"Seed Act, inspection and certification",pending,,New preparation baseline; no completion carried forward
+U09-006,U09,"Biocontrol agent importance, categories and examples",pending,,New preparation baseline; no completion carried forward
+U09-007,U09,"Biocontrol agents in pest and disease management",pending,,New preparation baseline; no completion carried forward
+U09-008,U09,"Oyster and button mushroom spawn/production",pending,,New preparation baseline; no completion carried forward
+U09-009,U09,"Organic composting, enriched FYM and vermicompost",pending,,New preparation baseline; no completion carried forward
+U09-010,U09,"Vermibed preparation, coir compost and quality standards",pending,,New preparation baseline; no completion carried forward
+U10-001,U10,"Farm management: farming systems, collective farming, planning and budgeting",pending,,New preparation baseline; no completion carried forward
+U10-002,U10,"Farm risk and uncertainty",pending,,New preparation baseline; no completion carried forward
+U10-003,U10,"Horticultural marketing: demand, supply, costs and margins",pending,,New preparation baseline; no completion carried forward
+U10-004,U10,"Warehousing, processing and cold storage",pending,,New preparation baseline; no completion carried forward
+U10-005,U10,"Marketing agencies, cooperative societies and regulated markets",pending,,New preparation baseline; no completion carried forward
+U10-006,U10,"NAFED, TANFED, NHB and commodity boards",pending,,New preparation baseline; no completion carried forward
+U10-007,U10,"Agricultural-input marketing and market intelligence",pending,,New preparation baseline; no completion carried forward
+U10-008,U10,"AGMARKNET, DEMIC, DMI, Uzhavar Sandhai and FPOs",pending,,New preparation baseline; no completion carried forward
+U10-009,U10,"Extension communication and mass-contact methods",pending,,New preparation baseline; no completion carried forward
+U10-010,U10,"Participatory Rural Appraisal and audio-visual aids",pending,,New preparation baseline; no completion carried forward
+U10-011,U10,"Farm journalism and media writing",pending,,New preparation baseline; no completion carried forward
+U10-012,U10,"ICT, agri-portals, Kisan Call Centre and mobile apps",pending,,New preparation baseline; no completion carried forward
+U10-013,U10,"Geo-tagging, photography and digital tools",pending,,New preparation baseline; no completion carried forward
+U10-014,U10,"Government schemes, flagship programmes and policy notes",pending,,New preparation baseline; no completion carried forward
+U10-015,U10,"AHO duties, calamity mitigation, crop compensation and CCE",pending,,New preparation baseline; no completion carried forward
+U10-016,U10,"Crop insurance and farmer revenue records",pending,,New preparation baseline; no completion carried forward
+U10-017,U10,"Drones, AI weather advisory and GIS mapping",pending,,New preparation baseline; no completion carried forward
+U10-018,U10,"Major horticultural research institutes",pending,,New preparation baseline; no completion carried forward

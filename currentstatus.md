@@ -1,15 +1,15 @@
 # TNPSC AHO — Current Study Status
 
-Last updated: 2026-12-16T19:54:12+00:00 (UTC)
+Last updated: 2026-12-17T00:00:00+00:00 (UTC)
 
 ## 1. Student preparation overview
 
 - Student name: Unknown
 - Examination: TNPSC Assistant Horticultural Officer (AHO)
 - Standard: Diploma Standard; Code 432
-- Preparation day: Unknown
-- Overall preparation: 0.76%
-- Overall status: In Progress
+- Preparation day: 1
+- Overall preparation: 0.00%
+- Overall status: Not Started
 
 ## 2. TNPSC Code 432 syllabus information
 
@@ -20,7 +20,7 @@ Last updated: 2026-12-16T19:54:12+00:00 (UTC)
 
 | Unit | Title | Status | Completed / total |
 |---|---|---|---:|
-| U01 | Basic Horticulture and Plant Propagation | In Progress | 1/21 |
+| U01 | Basic Horticulture and Plant Propagation | Not Started | 0/21 |
 | U02 | Soil and Fertility, Irrigation and Weed Management | Not Started | 0/14 |
 | U03 | Production Technology of Fruits and Vegetables | Not Started | 0/17 |
 | U04 | Production Technology of Flower Crops and Landscaping | Not Started | 0/12 |
@@ -35,8 +35,8 @@ Last updated: 2026-12-16T19:54:12+00:00 (UTC)
 
 | Topic ID | Unit | Topic | Status |
 |---|---|---|---|
-| U01-001 | U01 | Horticulture: definition, scope and importance | Completed |
-| U01-002 | U01 | Division and classification of horticultural crops | In Progress |
+| U01-001 | U01 | Horticulture: definition, scope and importance | Not Started |
+| U01-002 | U01 | Division and classification of horticultural crops | Not Started |
 | U01-003 | U01 | Horticultural zones in India and Tamil Nadu | Not Started |
 | U01-004 | U01 | Cropping systems and precision farming | Not Started |
 | U01-005 | U01 | Planting systems, HDP and UHDP | Not Started |
@@ -169,14 +169,16 @@ Last updated: 2026-12-16T19:54:12+00:00 (UTC)
 
 ## 5. Completed topics
 
-- U01-001 — Horticulture: definition, scope and importance
+- None recorded.
 
 ## 6. Partially completed topics
 
-- U01-002 — Division and classification of horticultural crops
+- None recorded.
 
 ## 7. Pending topics
 
+- U01-001 — Horticulture: definition, scope and importance
+- U01-002 — Division and classification of horticultural crops
 - U01-003 — Horticultural zones in India and Tamil Nadu
 - U01-004 — Cropping systems and precision farming
 - U01-005 — Planting systems, HDP and UHDP
@@ -311,40 +313,35 @@ Last updated: 2026-12-16T19:54:12+00:00 (UTC)
 
 | Date | Session | Topic IDs | Activity | Notes |
 |---|---|---|---|---|
-| Unknown | Unknown | Unknown | No verified structured log | Unknown |
+| Unknown | Unknown | Unknown | No new-cycle study session recorded | Historical logs archived |
 
 ## 9. MCQ performance summary
 
-- Tests: 1
-- Questions: 25
-- Correct: 22
-- Incorrect: 3
+- Tests: 0
+- Questions: 0
+- Correct: 0
+- Incorrect: 0
 - Unanswered: 0
-- Cumulative accuracy: 88.00%
-- LEGACY-001: 22/25 (88%) — legacy-record
+- Cumulative accuracy: 0.00%
 
 ## 10. Weak topics
 
-- Unknown for legacy test: three incorrect question IDs were not retained; no weak topics inferred.
+- None confirmed for the new preparation cycle.
 
 ## 11. Revision history
 
 | Date | Topic | Reason | Status | Update ID |
 |---|---|---|---|---|
-| Unknown | Unknown | No verified revision events | Unknown | Unknown |
+| Unknown | Unknown | No new-cycle revision events | Unknown | Unknown |
 
-## Verified legacy details preserved
+## 12. Historical pre-reset archive
 
-- Definition and origin of horticulture: previously recorded Completed.
-- Scope and branches of horticulture: previously recorded Completed; the broader U01-002 division/classification topic remains In Progress pending reconciliation of its additional coverage.
-- Nutrition/health completed: vitamin sources/functions; mineral sources/functions; dietary fibre/carbohydrates; protein/antioxidant sources.
-- Nutrition/health pending: nutritional deficiency disorders; health benefits of horticultural crops; nutritional importance of individual crops; food and nutritional security.
-- Historical MCQ: 22/25 (88%); one test; three incorrect question IDs and topic mapping: Unknown.
-- Economic, industrial and environmental importance; importance in India and Tamil Nadu: previously pending.
-- Next recorded starting point: Nutritional Deficiency Disorders.
+- Previous topic statuses, study logs, revision records, weak-topic notes, and generated status snapshots are preserved under `archive/2026-12-17-pre-reset/`.
+- Historical MCQ record: 22/25 (88.00%); retained separately and excluded from new-cycle metrics.
 
 ## Data integrity
 
-- Displayed states: Not Started, In Progress, Completed.
-- Unit status is derived from all child topics; only Completed topics count toward overall percentage.
-- Unknown information remains Unknown; partial topics do not count as complete.
+- Tracked syllabus topics: 131 across 10 units.
+- Completed: 0; In Progress: 0; Not Started: 131; completion: 0.00%.
+- All topic states are initialized as pending; no historical completion is carried forward.
+- Historical records remain archived and the syllabus database is unchanged.
