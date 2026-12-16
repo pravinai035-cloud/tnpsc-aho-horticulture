@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "syllabus_code": "432",
+  "source": "https://www.tnpsc.gov.in/static_pdf/syllabus/HORTI_DIPLOMA_STD.pdf",
+  "verified_on": "2026-12-17",
+  "status_definitions": {
+    "completed": "Student explicitly confirmed completion",
+    "partial": "Student confirmed some but not all subtopics",
+    "pending": "Not yet confirmed as studied",
+    "skipped": "Student explicitly confirmed skip; not equivalent to completed"
+  },
+  "units": [
+    {
+      "id": "U01",
+      "name": "Basic Horticulture and Plant Propagation",
+      "topics": [
+        "Horticulture: definition, scope and importance",
+        "Division and classification of horticultural crops",
+        "Horticultural zones in India and Tamil Nadu",
+        "Cropping systems and precision farming",
+        "Planting systems, HDP and UHDP",
+        "Irrigation systems and nutrient application methods",
+        "Weed management",
+        "Training and pruning systems",
+        "Special horticultural practices",
+        "Maturity indices, harvesting, pre-cooling, packaging and storage",
+        "Protected cultivation",
+        "Propagation tools, implements, media and containers",
+        "Nursery beds, seed treatment and sowing",
+        "Pro-tray nursery and seedling production",
+        "Potting, depotting and repotting",
+        "Asexual propagation: cuttings, layering, grafting and budding",
+        "Propagation structures, mist chamber and shade net",
+        "Hardening, maintenance and polyhouse",
+        "Growth regulators in propagation",
+        "Nursery nutrient management and plant protection",
+        "Nursery records, maintenance, act and certification"
+      ]
+    },
+    {
+      "id": "U02",
+      "name": "Soil and Fertility, Irrigation and Weed Management",
+      "topics": [
+        "Soil types and physical and chemical properties",
+        "Soil organic matter",
+        "Essential plant nutrients: major, secondary and micronutrients",
+        "Manures and fertilizer classes and reactions in soil",
+        "Soil fertility and integrated nutrient management",
+        "Soil Health Card",
+        "Acid, saline and alkaline soils: reclamation and management",
+        "Rootstocks for problem soils",
+        "Irrigation water sources and critical crop-water stages",
+        "Irrigation scheduling and fertigation",
+        "Irrigation methods and water conservation",
+        "Weed identification and study",
+        "Weed-control methods and herbicides",
+        "Integrated weed management"
+      ]
+    },
+    {
+      "id": "U03",
+      "name": "Production Technology of Fruits and Vegetables",
+      "topics": [
+        "Fruit production in Tamil Nadu and orchard layout",
+        "Tropical fruits: mango, banana, grapes, papaya, sapota, guava, acid lime, jackfruit and dragon fruit",
+        "Subtropical and temperate fruits: pineapple, avocado, mandarin, apple, pear, plum and strawberry",
+        "Fruit crop propagation, varieties, climate, soil and production practices",
+        "Fruit training, pruning, growth regulators and maturity standards",
+        "Fruit harvest, post-harvest handling, grading, packing, storage and value addition",
+        "HDP/UHDP, top working, double working and orchard rejuvenation",
+        "Organic fruit production, certification and GAP",
+        "Dryland horticulture zones, crops and production practices",
+        "Dryland crop handling: aonla, custard apple, pomegranate, ber, jamun, Manila tamarind and wood apple",
+        "Soil/moisture conservation and antitranspirants",
+        "Vegetable cultivation in Tamil Nadu and garden types",
+        "Vegetable crop varieties, seed rate, sowing and nursery/pro-tray practices",
+        "Vegetable transplanting, manuring, irrigation and fertigation",
+        "Nutrient deficiencies and corrective measures; growth regulators",
+        "Training, staking, pruning and physiological disorders",
+        "Maturity, harvest, grading, sorting, packing, storage and yield of listed vegetables"
+      ]
+    },
+    {
+      "id": "U04",
+      "name": "Production Technology of Flower Crops and Landscaping",
+      "topics": [
+        "Commercial loose flowers and production: rose, jasmine, tuberose, chrysanthemum, marigold, crossandra, celosia, nerium and gomphrena",
+        "Floral concrete and pigment extraction",
+        "Protected cut-flower production and listed cut-flower crops",
+        "Fillers and foliage crops",
+        "Cut-flower post-harvest management, decoration, bouquets and dry flowers",
+        "Grading, packing, marketing and Tamil Nadu flower auction centres",
+        "Ornamental gardening, landscaping and nursery business",
+        "Garden principles, styles, types, components and adornments",
+        "Planting and maintenance of ornamental plant groups",
+        "Special gardens: sunken, roof, rock and vertical gardens",
+        "Bonsai, lawns and sports turf",
+        "Flower arrangements and dry-flower making"
+      ]
+    },
+    {
+      "id": "U05",
+      "name": "Production Technology of Spices, Plantation Crops, Medicinal and Aromatic Crops",
+      "topics": [
+        "Spice crops in Tamil Nadu and production of pepper, cardamom, turmeric, ginger, clove, nutmeg, cinnamon, tamarind, curry leaf and coriander",
+        "Spice harvesting, processing, grading, packing, organic farming and GAP",
+        "Plantation crops in Tamil Nadu: tea, coffee, rubber, cocoa, cashew, coconut, arecanut, oil palm and palmyrah",
+        "Plantation crop cultural operations, harvest, processing, grading, packing, organic farming and GAP",
+        "Medicinal and aromatic plants: importance, area, production and contract farming",
+        "Medicinal crop production: glory lily, coleus, senna, periwinkle, gymnema, ashwagandha, phyllanthus, kalmegh and aloe vera",
+        "Aromatic crop production: Japanese mint, rosemary, lemon grass, citronella, palmarosa, vettiver, geranium, patchouli and basil"
+      ]
+    },
+    {
+      "id": "U06",
+      "name": "Insect Pests and Diseases of Horticultural Crops and Their Management",
+      "topics": [
+        "Pest categories, management principles and components",
+        "Natural enemies and integrated pest management",
+        "Pest traps and management of chewing insects, borers and sap feeders",
+        "Storage and polyhouse pest management",
+        "Plant-parasitic nematodes",
+        "Plant disease etiology, symptoms and integrated management",
+        "Important fruit crop pests and diseases",
+        "Important vegetable crop pests and diseases",
+        "Important spice and condiment crop pests and diseases",
+        "Important plantation crop pests and diseases",
+        "Important flower crop pests and diseases",
+        "Important medicinal plant pests and diseases"
+      ]
+    },
+    {
+      "id": "U07",
+      "name": "Post-Harvest Handling and Value Addition of Horticultural Crops",
+      "topics": [
+        "Scope and importance of post-harvest technology",
+        "Washing, grading, sorting, pre-cooling and pre-treatments",
+        "Blanching and peeling methods",
+        "Dehydration and canning",
+        "Thermal and low-temperature processing",
+        "Cold storage and controlled/modified atmosphere storage",
+        "Refrigerated transport, ripening chambers and packaging",
+        "Fruit products: jam, jelly, squash, RTS and candy",
+        "Vegetable products: pickle, chutney, sauce and ketchup",
+        "Spice oleoresins, masala powders and mixes",
+        "Food safety and quality standards: AGMARK, BIS, FSSAI, HACCP, Codex and ISO"
+      ]
+    },
+    {
+      "id": "U08",
+      "name": "Livestock Management and Poultry Production",
+      "topics": [
+        "Livestock and poultry significance and production systems",
+        "Cattle breeds, artificial insemination, housing, feed and fodder",
+        "Cattle diseases and management",
+        "Sheep and goat breeds, economic traits and rearing systems",
+        "Sheep/goat housing, nutrition, diseases and parasite control",
+        "Commercial layer, broiler and backyard poultry",
+        "Poultry housing, brooding, deep-litter and cage systems",
+        "Poultry nutrition by growth/production stage",
+        "Poultry diseases, causative organisms, symptoms, vaccination and prevention"
+      ]
+    },
+    {
+      "id": "U09",
+      "name": "Commercial Agriculture",
+      "topics": [
+        "Seed production principles: varieties, hybrids, emasculation and pollination",
+        "Isolation distance, rouging and planting ratio",
+        "Seed production techniques for listed vegetable crops",
+        "Seed extraction, processing, treatment, packaging and storage",
+        "Seed Act, inspection and certification",
+        "Biocontrol agent importance, categories and examples",
+        "Biocontrol agents in pest and disease management",
+        "Oyster and button mushroom spawn/production",
+        "Organic composting, enriched FYM and vermicompost",
+        "Vermibed preparation, coir compost and quality standards"
+      ]
+    },
+    {
+      "id": "U10",
+      "name": "Farm Management, Marketing and Extension Education",
+      "topics": [
+        "Farm management: farming systems, collective farming, planning and budgeting",
+        "Farm risk and uncertainty",
+        "Horticultural marketing: demand, supply, costs and margins",
+        "Warehousing, processing and cold storage",
+        "Marketing agencies, cooperative societies and regulated markets",
+        "NAFED, TANFED, NHB and commodity boards",
+        "Agricultural-input marketing and market intelligence",
+        "AGMARKNET, DEMIC, DMI, Uzhavar Sandhai and FPOs",
+        "Extension communication and mass-contact methods",
+        "Participatory Rural Appraisal and audio-visual aids",
+        "Farm journalism and media writing",
+        "ICT, agri-portals, Kisan Call Centre and mobile apps",
+        "Geo-tagging, photography and digital tools",
+        "Government schemes, flagship programmes and policy notes",
+        "AHO duties, calamity mitigation, crop compensation and CCE",
+        "Crop insurance and farmer revenue records",
+        "Drones, AI weather advisory and GIS mapping",
+        "Major horticultural research institutes"
+      ]
+    }
+  ]
+}
