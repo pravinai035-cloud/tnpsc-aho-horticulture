@@ -56,6 +56,10 @@ When the student says **“Save today's study progress”**, ChatGPT must:
     "correct": 1,
     "incorrect": 1,
     "unanswered": 0,
+    "answers": [
+      {"question_no": 1, "topic_id": "U01-003", "question_text": "Question one?", "selected_answer": "A", "correct_answer": "A"},
+      {"question_no": 2, "topic_id": "U01-003", "question_text": "Question two?", "selected_answer": "B", "correct_answer": "C"}
+    ],
     "weak_topic_ids": ["U01-003"]
   },
   "weak_topic_ids": ["U01-003"],
