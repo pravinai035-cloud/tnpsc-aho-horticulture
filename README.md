@@ -86,3 +86,8 @@ After completing repository analysis, wait for:
 ---
 
 **FINAL OBJECTIVE:** Complete 100% of the TNPSC AHO Horticulture syllabus and achieve examination readiness.
+
+
+## ChatGPT progress synchronization
+
+See docs/CHATGPT_GITHUB_SYNC.md, docs/API_SETUP.md, docs/SECURITY.md and docs/PROGRESS_UPDATE_FORMAT.md. The Custom GPT Action specification is docs/openapi/chatgpt-progress-sync.openapi.json. Submit confirmed study outcomes to the authenticated GitHub Contents API inbox on automation/full-preparation-system; GitHub Actions validates and commits the records. Configure the fine-grained PAT in GPT Action Authentication settings. The daily consistency refresh is configured in progress-sync.yml; GitHub scheduled workflows run only from the default branch, so the schedule becomes active only after this workflow is merged into the default branch. Push-triggered sync on the feature branch works without modifying main.
