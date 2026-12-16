@@ -62,7 +62,10 @@ def process(p,root=ROOT):
   rows.append({"topic_id":x["topic_id"],"unit_id":unit,"topic":name,"status":ST[x["status"]],"confirmed_on":p["study_date"],"notes":"ChatGPT sync "+p["update_id"]+"; "+p.get("summary","")})
  write_csv(cp,rows,fields)
  dp=root/"progress/DAILY_LOG.csv";dr=read_csv(dp);df=list(dr[0]) if dr else ["date","session_id","topic_ids","activity","student_confirmation","notes"]
- dr.append({"date":p["study_date"],"session_id":p["update_id"],"topic_ids":";".join(x["topic_id"] for x in p["topic_updates"]),"activity":"ChatGPT study session","student_confirmation":"Explicitly confirmed","notes":p.get("summary","")+((" Duration: "+str(p["duration_minutes"])+" minutes.") if p.get("duration_minutes") is not None else "")})
+ entry={"date":p["study_date"],"topic_ids":";".join(x["topic_id"] for x in p["topic_updates"]),"activity":"ChatGPT study session","student_confirmation":"Explicitly confirmed","notes":"Sync ID: "+p["update_id"]+"; "+p.get("summary","")+(( " Duration: "+str(p["duration_minutes"])+" minutes.") if p.get("duration_minutes") is not None else "")}
+ if "session_id" in df:entry["session_id"]=p["update_id"]
+ if "day" in df:entry["day"]=p.get("study_day","Unknown")
+ dr.append({k:v for k,v in entry.items() if k in df})
  write_csv(dp,dr,df)
  m=p.get("mcq")
  if m:
