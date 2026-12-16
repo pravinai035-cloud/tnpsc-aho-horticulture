@@ -23,7 +23,7 @@ When the student says **“Save today's study progress”**, ChatGPT must:
 - A topic is Completed only after explicit confirmation that the topic is finished. In Progress means the student confirmed some study but not full completion.
 - Do not write a Not Started update for a topic that was not studied; untouched topics remain as they are.
 - Never infer study from teaching, assigned coverage, elapsed time, or a quiz being generated.
-- MCQ fields are recorded only when the student has submitted answers and ChatGPT has evaluated them. Counts must satisfy questions = correct + incorrect + unanswered. Never infer missing answers.
+- MCQ fields are recorded only when the student has submitted answers and ChatGPT has evaluated them. Supply one question-level answer object per question, including question number, exact topic ID, question text, selected option, and correct option. Use an empty selected_answer only for an unanswered question. The automation recalculates results and requires the per-question totals to match the submitted aggregate. Never infer missing answers.\n- Question-level results are stored in progress/MCQ_ANSWERS.csv and validated against progress/MCQ_HISTORY.csv. Historical tests without question-level detail remain historical and are not fabricated.
 - Weak-topic IDs require actual question-level evidence or an explicit student-identified weakness. The historical legacy test has no question-level mapping and must not be retroactively assigned weak topics.
 - Revision entries are written only when the student requests or confirms revision.
 - Preserve append-only history. Duplicate update IDs and duplicate MCQ test IDs are rejected.
