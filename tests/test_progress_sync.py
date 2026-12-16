@@ -6,7 +6,8 @@ class SyncTests(unittest.TestCase):
  def setUp(self):
   self.temp=tempfile.TemporaryDirectory();self.root=Path(self.temp.name)
   for d in ("syllabus","progress","prompts"): (self.root/d).mkdir(parents=True,exist_ok=True)
-  (self.root/"syllabus/TOPIC_DATABASE.json").write_text(json.dumps({"syllabus_code":"432","units":[{"id":"U01","name":"One","topics":["A","B"]},{"id":"U02","name":"Two","topics":["C"]}]}))
+  units=[{"id":"U01","name":"One","topics":["A","B"]},{"id":"U02","name":"Two","topics":["C"]}]+[{"id":"U{:02d}".format(i),"name":"Unit {}".format(i),"topics":["Topic {}".format(i)]} for i in range(3,11)]
+  (self.root/"syllabus/TOPIC_DATABASE.json").write_text(json.dumps({"syllabus_code":"432","units":units}))
   (self.root/"progress/TOPIC_COMPLETION.csv").write_text("topic_id,unit_id,topic,status,confirmed_on,notes\n")
   (self.root/"progress/DAILY_LOG.csv").write_text("date,session_id,topic_ids,activity,student_confirmation,notes\n")
   (self.root/"progress/MCQ_HISTORY.csv").write_text("test_id,date,topic_ids,question_count,correct,incorrect,unanswered,score,accuracy_percent,weak_topic_ids,source_notes\n")
