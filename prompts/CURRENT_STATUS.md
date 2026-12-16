@@ -1,6 +1,6 @@
 # TNPSC AHO — Current Study Status
 
-Last updated: 2026-12-16T19:53:28+00:00 (UTC)
+Last updated: 2026-12-16T19:54:12+00:00 (UTC)
 
 ## 1. Student preparation overview
 
@@ -336,7 +336,7 @@ Last updated: 2026-12-16T19:53:28+00:00 (UTC)
 ## Verified legacy details preserved
 
 - Definition and origin of horticulture: previously recorded Completed.
-- Scope and branches of horticulture: previously recorded Completed.
+- Scope and branches of horticulture: previously recorded Completed; the broader U01-002 division/classification topic remains In Progress pending reconciliation of its additional coverage.
 - Nutrition/health completed: vitamin sources/functions; mineral sources/functions; dietary fibre/carbohydrates; protein/antioxidant sources.
 - Nutrition/health pending: nutritional deficiency disorders; health benefits of horticultural crops; nutritional importance of individual crops; food and nutritional security.
 - Historical MCQ: 22/25 (88%); one test; three incorrect question IDs and topic mapping: Unknown.
