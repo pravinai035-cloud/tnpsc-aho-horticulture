@@ -49,6 +49,29 @@ def validate(root=ROOT):
    except (ValueError,KeyError):errors.append("MCQ history counts invalid for answer rows: "+key);continue
    if counts!=(g["correct"],g["incorrect"],g["unanswered"]) or int(h["question_count"])!=len(g["numbers"]):
     errors.append("MCQ answer rows do not reconcile with history: "+key)
+ for r in read_csv(root/"progress/DAILY_LOG.csv"):
+  for tid in (r.get("topic_ids") or "").split(";"):
+   if tid and tid not in topics:errors.append("Unknown daily-log topic_id: "+tid)
+  if r.get("student_confirmation") and r.get("student_confirmation")!="Explicitly confirmed":
+   errors.append("Daily log confirmation marker invalid: "+r.get("date",""))
+  if r.get("date") and r.get("date")!="legacy-record":
+   try:date.fromisoformat(r["date"])
+   except ValueError:errors.append("Invalid daily-log date: "+r.get("date",""))
+ revision_ids=set()
+ for r in read_csv(root/"progress/REVISION_LOG.csv"):
+  rid=r.get("revision_id","")
+  if not rid or rid in revision_ids:errors.append("Missing or duplicate revision_id: "+rid)
+  revision_ids.add(rid)
+  if r.get("topic_id") not in topics:errors.append("Unknown revision topic_id: "+r.get("topic_id",""))
+ event_path=root/"progress/SYNC_EVENTS.jsonl"
+ if event_path.exists():
+  event_ids=set()
+  for line in event_path.read_text(encoding="utf-8").splitlines():
+   if not line.strip():continue
+   try:event=json.loads(line);uid=event.get("update_id","")
+   except (ValueError,AttributeError):errors.append("Malformed sync event record.");continue
+   if not uid or uid in event_ids:errors.append("Missing or duplicate sync update_id: "+uid)
+   event_ids.add(uid)
  if db.get("syllabus_code")!="432" or len(db.get("units",[]))!=10:errors.append("Expected ten units for Code 432.")
  return errors,warnings,topics,latest
 def dashboard(root=ROOT):
