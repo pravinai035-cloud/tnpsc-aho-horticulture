@@ -17,7 +17,15 @@ def validate(root=ROOT):
   if r.get("status") not in STATUSES:errors.append("Invalid status: "+tid)
   if tid in latest:warnings.append("Multiple history rows for "+tid+"; latest wins.")
   latest[tid]=r
+ mcq_test_ids=set()
  for r in read_csv(root/"progress/MCQ_HISTORY.csv"):
+  test_id=r.get("test_id","")
+  if not test_id or test_id in mcq_test_ids:errors.append("Missing or duplicate MCQ test_id: "+test_id)
+  mcq_test_ids.add(test_id)
+  for tid in (r.get("topic_ids") or "").split(";"):
+   if tid and tid not in topics:errors.append("Unknown MCQ topic_id: "+tid)
+  for tid in (r.get("weak_topic_ids") or "").split(";"):
+   if tid and tid not in topics:errors.append("Unknown weak topic_id: "+tid)
   try:
    q,c,i,u=[int(r.get(k) or 0) for k in ("question_count","correct","incorrect","unanswered")]
    if q!=c+i+u or q<1 or min(c,i,u)<0:errors.append("Invalid MCQ counts: "+r.get("test_id",""))
