@@ -391,7 +391,7 @@ Understand and follow these commands throughout my TNPSC AHO preparation.
 In every new ChatGPT conversation, I will paste:
 
 1. This MASTER PROMPT.
-2. My latest CURRENT STATUS PROMPT.
+2. My latest CURRENT STATUS PROMPT [Open File](./CURRENT_STATUS.md).
 3. My complete official detailed syllabus if it is not already available.
 
 Then I will ask:
