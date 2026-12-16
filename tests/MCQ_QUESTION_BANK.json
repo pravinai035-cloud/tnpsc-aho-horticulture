@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "description": "Question bank. Questions must reference one or more topic_ids and verified source URLs. Never include questions from uncompleted topics in the standard 25-question test.",
+  "questions": []
+}
