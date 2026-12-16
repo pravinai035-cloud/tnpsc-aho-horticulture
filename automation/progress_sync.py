@@ -42,6 +42,10 @@ def validate(p,topics):
   if any(x not in topics for x in m.get("weak_topic_ids",[])):raise ValueError("Unknown MCQ weak topic")
  if not isinstance(p.get("summary",""),str) or len(p.get("summary",""))>2000:raise ValueError("summary max length is 2000")
 def process(p,root=ROOT):
+ if isinstance(p,dict) and p.get("kind")=="healthcheck":
+  uid=p.get("update_id","")
+  if not isinstance(uid,str) or not re.fullmatch(r"[A-Za-z0-9_-]{8,80}",uid):raise ValueError("Invalid healthcheck update_id")
+  return {"status":"healthcheck","update_id":uid,"progress_changed":False}
  db,topics=catalog(root);validate(p,topics)
  ev=root/"progress/SYNC_EVENTS.jsonl"
  old=[json.loads(x) for x in ev.read_text(encoding="utf-8").splitlines() if x.strip()] if ev.exists() else []
