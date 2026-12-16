@@ -1,0 +1,39 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "TNPSC AHO Progress Sync",
+    "version": "1.0.0",
+    "description": "Create an authenticated progress inbox file; GitHub Actions validates and commits progress on the feature branch."
+  },
+  "servers": [{"url": "https://api.github.com"}],
+  "security": [{"GitHubToken": []}],
+  "paths": {
+    "/repos/pravinai035-cloud/tnpsc-aho-horticulture/contents/progress/inbox/{update_id}.json": {
+      "put": {
+        "operationId": "submitAhoProgress",
+        "summary": "Submit a confirmed study session",
+        "description": "Create a unique inbox file on automation/full-preparation-system. The content field must be base64 of the UTF-8 JSON payload. HTTP 201 confirms inbox creation only; check the workflow for final processing.",
+        "parameters": [
+          {"name":"update_id","in":"path","required":true,"schema":{"type":"string","pattern":"^[A-Za-z0-9_-]{8,80}$"}},
+          {"name":"X-GitHub-Api-Version","in":"header","required":true,"schema":{"type":"string","default":"2022-11-28"}}
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {"application/json":{"schema":{"type":"object","required":["message","content","branch"],"properties":{"message":{"type":"string"},"content":{"type":"string","description":"Base64-encoded UTF-8 JSON progress payload"},"branch":{"type":"string","enum":["automation/full-preparation-system"]}}}}}
+        },
+        "responses": {
+          "201":{"description":"Inbox file created; wait for workflow"},
+          "401":{"description":"Authentication failed"},
+          "403":{"description":"Contents write permission missing"},
+          "409":{"description":"Concurrent ref conflict"},
+          "422":{"description":"Duplicate file path or invalid request"}
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "GitHubToken":{"type":"http","scheme":"bearer","bearerFormat":"GitHub fine-grained PAT"}
+    }
+  }
+}

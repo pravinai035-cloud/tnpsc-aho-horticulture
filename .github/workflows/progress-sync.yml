@@ -1,0 +1,47 @@
+name: ChatGPT progress sync
+on:
+  push:
+    branches: ["automation/full-preparation-system"]
+    paths: ["progress/inbox/*.json", "automation/**", "tests/**", "syllabus/TOPIC_DATABASE.json", ".github/workflows/progress-sync.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: "0 1 * * *" # Daily consistency refresh; activates when workflow is on default branch
+permissions:
+  contents: write
+concurrency:
+  group: aho-progress-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/automation/full-preparation-system' || github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: automation/full-preparation-system
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run sync tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate and process inbox
+        run: |
+          shopt -s nullglob
+          for file in progress/inbox/*.json; do
+            [ -f "$file" ] || continue
+            python automation/progress_sync.py "$file"
+            rm "$file"
+          done
+          python automation/validate_syllabus.py
+          python automation/generate_dashboard.py
+          python automation/sync_current_status.py
+      - name: Commit only to feature branch
+        run: |
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add progress currentstatus.md prompts/CURRENT_STATUS.md
+            git commit -m "chore: sync ChatGPT study progress"
+            git push origin HEAD:automation/full-preparation-system
+          fi
