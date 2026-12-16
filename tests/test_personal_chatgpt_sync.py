@@ -70,6 +70,52 @@ class PersonalChatGPTSyncTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "completion_confirmed=true"):
             process(payload, self.root)
 
+
+    def test_mcq_question_level_answers_are_persisted_and_checked(self):
+        payload = {
+            "update_id": "session-20261217-mcq",
+            "study_date": "2026-12-17",
+            "student_confirmation": True,
+            "confirmation_summary": "Student approved recording of evaluated MCQ answers.",
+            "topic_updates": [{"topic_id": "U01-001", "status": "In Progress"}],
+            "mcq": {
+                "test_id": "test-20261217-mcq",
+                "question_count": 2,
+                "correct": 1,
+                "incorrect": 1,
+                "unanswered": 0,
+                "answers": [
+                    {"question_no": 1, "topic_id": "U01-001", "question_text": "Question one?", "selected_answer": "A", "correct_answer": "A"},
+                    {"question_no": 2, "topic_id": "U01-001", "question_text": "Question two?", "selected_answer": "B", "correct_answer": "C"}
+                ]
+            }
+        }
+        result = process(payload, self.root)
+        self.assertEqual(result["status"], "success")
+        rows = list(csv.DictReader((self.root / "progress/MCQ_ANSWERS.csv").open(encoding="utf-8")))
+        self.assertEqual([row["result"] for row in rows], ["Correct", "Incorrect"])
+
+    def test_mcq_aggregate_must_match_answer_details(self):
+        payload = {
+            "update_id": "session-20261217-mcqbad",
+            "study_date": "2026-12-17",
+            "student_confirmation": True,
+            "confirmation_summary": "Student approved the test record.",
+            "topic_updates": [{"topic_id": "U01-001", "status": "In Progress"}],
+            "mcq": {
+                "test_id": "test-20261217-mcqbad",
+                "question_count": 1,
+                "correct": 1,
+                "incorrect": 0,
+                "unanswered": 0,
+                "answers": [
+                    {"question_no": 1, "topic_id": "U01-001", "question_text": "Question?", "selected_answer": "B", "correct_answer": "A"}
+                ]
+            }
+        }
+        with self.assertRaisesRegex(ValueError, "aggregate counts"):
+            process(payload, self.root)
+
     def test_confirmed_update_writes_log_and_status(self):
         payload = {
             "update_id": "session-20261217-003",
