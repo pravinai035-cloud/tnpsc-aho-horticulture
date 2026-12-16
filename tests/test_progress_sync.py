@@ -9,7 +9,7 @@ class SyncTests(unittest.TestCase):
   units=[{"id":"U01","name":"One","topics":["A","B"]},{"id":"U02","name":"Two","topics":["C"]}]+[{"id":"U{:02d}".format(i),"name":"Unit {}".format(i),"topics":["Topic {}".format(i)]} for i in range(3,11)]
   (self.root/"syllabus/TOPIC_DATABASE.json").write_text(json.dumps({"syllabus_code":"432","units":units}))
   (self.root/"progress/TOPIC_COMPLETION.csv").write_text("topic_id,unit_id,topic,status,confirmed_on,notes\n")
-  (self.root/"progress/DAILY_LOG.csv").write_text("date,session_id,topic_ids,activity,student_confirmation,notes\n")
+  (self.root/"progress/DAILY_LOG.csv").write_text("date,day,topic_ids,activity,student_confirmation,notes\n")
   (self.root/"progress/MCQ_HISTORY.csv").write_text("test_id,date,topic_ids,question_count,correct,incorrect,unanswered,score,accuracy_percent,weak_topic_ids,source_notes\n")
   (self.root/"progress/WEAK_TOPICS.md").write_text("# Weak Topics\n")
   (self.root/"progress/REVISION_LOG.csv").write_text("revision_id,date,topic_id,reason,status,source_update_id\n")
@@ -46,5 +46,5 @@ class SyncTests(unittest.TestCase):
   process(p,self.root);self.assertIn("80.00",(self.root/"progress/MCQ_HISTORY.csv").read_text())
  def test_sequential_sessions_preserve_history(self):
   process(self.payload,self.root);p=dict(self.payload);p["update_id"]="session-87654321";p["topic_updates"]=[{"topic_id":"U01-002","status":"In Progress"}];process(p,self.root)
-  self.assertEqual(len(list(csv.DictReader((self.root/"progress/DAILY_LOG.csv").open()))),2)
+  self.assertEqual(len(list(csv.DictReader((self.root/"progress/DAILY_LOG.csv").open()))),2)\n  self.assertIn("Sync ID: session-12345678",(self.root/"progress/DAILY_LOG.csv").read_text())
 if __name__=="__main__":unittest.main()
