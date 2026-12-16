@@ -4,6 +4,8 @@ on:
     branches: ["automation/full-preparation-system"]
     paths: ["progress/inbox/*.json", "automation/**", "tests/**", "syllabus/TOPIC_DATABASE.json", ".github/workflows/progress-sync.yml"]
   workflow_dispatch:
+  schedule:
+    - cron: "0 1 * * *" # Daily consistency refresh; activates when workflow is on default branch
 permissions:
   contents: write
 concurrency:
@@ -11,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   sync:
-    if: github.ref == 'refs/heads/automation/full-preparation-system'
+    if: github.ref == 'refs/heads/automation/full-preparation-system' || github.event_name == 'schedule'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
