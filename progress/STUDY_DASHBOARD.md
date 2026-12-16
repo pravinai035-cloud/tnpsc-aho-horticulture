@@ -1,21 +1,21 @@
 # TNPSC AHO Study Dashboard
 
-> Generated: 2026-12-16 | TNPSC Code 432
+> Generated: 2026-12-17 | TNPSC Code 432
 
 ## Overall syllabus status
 
 - Tracked topics: 131
-- Completed: 1
-- In Progress: 1
-- Not Started: 129
+- Completed: 0
+- In Progress: 0
+- Not Started: 131
 - Skipped (not counted complete): 0
-- Overall completion: 0.76%
+- Overall completion: 0.00%
 
 ## Unit progress
 
 | Unit | Name | Completed | In Progress | Not Started | Skipped | Total |
 |---|---|---:|---:|---:|---:|---:|
-| U01 | Basic Horticulture and Plant Propagation | 1 | 1 | 19 | 0 | 21 |
+| U01 | Basic Horticulture and Plant Propagation | 0 | 0 | 21 | 0 | 21 |
 | U02 | Soil and Fertility, Irrigation and Weed Management | 0 | 0 | 14 | 0 | 14 |
 | U03 | Production Technology of Fruits and Vegetables | 0 | 0 | 17 | 0 | 17 |
 | U04 | Production Technology of Flower Crops and Landscaping | 0 | 0 | 12 | 0 | 12 |
@@ -28,12 +28,12 @@
 
 ## MCQ performance
 
-- Tests: 1
-- Questions: 25
-- Correct: 22
-- Cumulative accuracy: 88.00%
+- Tests: 0
+- Questions: 0
+- Correct: 0
+- Cumulative accuracy: 0.00%
 
-Historical aggregate scores do not identify weak topics.
+Historical MCQ results are preserved separately in `archive/2026-12-17-pre-reset/MCQ_HISTORY.csv` and excluded from new-cycle metrics.
 
 ## Validation
 
