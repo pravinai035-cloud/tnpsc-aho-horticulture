@@ -19,6 +19,15 @@ class SyncTests(unittest.TestCase):
   out=process({"kind":"healthcheck","update_id":"healthcheck-123456"},self.root)
   self.assertEqual(out["status"],"healthcheck")
   self.assertNotIn("healthcheck",(self.root/"progress/TOPIC_COMPLETION.csv").read_text())
+ def test_action_auth_and_api_failure_contract(self):
+  spec=json.loads((Path(__file__).resolve().parents[1]/"docs/openapi/chatgpt-progress-sync.openapi.json").read_text())
+  self.assertEqual(spec["components"]["securitySchemes"]["GitHubToken"]["scheme"],"bearer")
+  op=spec["paths"][next(iter(spec["paths"]))]["put"]
+  for code in ("201","401","403","409","422"):self.assertIn(code,op["responses"])
+ def test_workflow_serializes_concurrent_runs(self):
+  workflow=(Path(__file__).resolve().parents[1]/".github/workflows/progress-sync.yml").read_text()
+  self.assertIn("group: aho-progress-sync",workflow)
+  self.assertIn("cancel-in-progress: false",workflow)
  def test_valid_update(self):
   self.assertEqual(process(self.payload,self.root)["status"],"success")
   self.assertTrue((self.root/"currentstatus.md").exists())
