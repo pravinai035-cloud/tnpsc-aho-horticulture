@@ -29,7 +29,7 @@ def generate(root=ROOT):
   L += ["","## "+heading,""]
   vals=[x for x in topics if x[3]==state];L += ["- {} — {}".format(x[0],x[2]) for x in vals] or ["- None recorded."]
  L += ["","## 8. Daily study log","","| Date | Session | Topic IDs | Activity | Notes |","|---|---|---|---|---|"]
- for x in logs:L.append("| {} | {} | {} | {} | {} |".format(x.get("date",""),x.get("session_id",""),x.get("topic_ids",""),x.get("activity",""),x.get("notes","").replace("|","/")))
+ for x in logs:L.append("| {} | {} | {} | {} | {} |".format(x.get("date",""),x.get("session_id",x.get("day","Unknown")),x.get("topic_ids",""),x.get("activity",""),x.get("notes","").replace("|","/")))
  if not logs:L.append("| Unknown | Unknown | Unknown | No verified structured log | Unknown |")
  incorrect=sum(int(x.get("incorrect") or 0) for x in mcqs);unanswered=sum(int(x.get("unanswered") or 0) for x in mcqs)
  L += ["","## 9. MCQ performance summary","","- Tests: {}".format(len(mcqs)),"- Questions: {}".format(q),"- Correct: {}".format(correct),"- Incorrect: {}".format(incorrect),"- Unanswered: {}".format(unanswered),"- Cumulative accuracy: {:.2f}%".format(100*correct/q if q else 0)]
