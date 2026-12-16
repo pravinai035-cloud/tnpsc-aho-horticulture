@@ -24,6 +24,31 @@ def validate(root=ROOT):
    if r.get("accuracy_percent"):
     if abs(float(r["accuracy_percent"])-100*c/q)>0.02:errors.append("Incorrect MCQ percentage: "+r.get("test_id",""))
   except (ValueError,ZeroDivisionError):errors.append("Non-numeric MCQ values: "+r.get("test_id",""))
+ answer_path=root/"progress/MCQ_ANSWERS.csv"
+ if answer_path.exists():
+  answer_rows=read_csv(answer_path);groups={}
+  for r in answer_rows:
+   tid=r.get("topic_id","")
+   if tid not in topics:errors.append("Unknown MCQ answer topic_id: "+tid)
+   if r.get("result") not in ("Correct","Incorrect","Unanswered"):errors.append("Invalid MCQ answer result: "+r.get("test_id",""))
+   selected=r.get("selected_answer","");answer=r.get("correct_answer","")
+   expected="Unanswered" if not selected else "Correct" if selected==answer else "Incorrect"
+   if selected not in ("","A","B","C","D") or answer not in ("A","B","C","D") or r.get("result")!=expected:
+    errors.append("MCQ answer result does not match selected/correct answer: "+r.get("test_id",""))
+   key=r.get("test_id","");g=groups.setdefault(key,{"correct":0,"incorrect":0,"unanswered":0,"numbers":set()})
+   try:number=int(r.get("question_no","0"))
+   except ValueError:number=0
+   if number<1 or number in g["numbers"]:errors.append("Duplicate/invalid MCQ question number: "+key)
+   g["numbers"].add(number)
+   g[expected.lower()]+=1
+  history={r.get("test_id",""):r for r in read_csv(root/"progress/MCQ_HISTORY.csv")}
+  for key,g in groups.items():
+   h=history.get(key)
+   if not h:errors.append("MCQ answer rows have no history record: "+key);continue
+   try:counts=(int(h["correct"]),int(h["incorrect"]),int(h["unanswered"]))
+   except (ValueError,KeyError):errors.append("MCQ history counts invalid for answer rows: "+key);continue
+   if counts!=(g["correct"],g["incorrect"],g["unanswered"]) or int(h["question_count"])!=len(g["numbers"]):
+    errors.append("MCQ answer rows do not reconcile with history: "+key)
  if db.get("syllabus_code")!="432" or len(db.get("units",[]))!=10:errors.append("Expected ten units for Code 432.")
  return errors,warnings,topics,latest
 def dashboard(root=ROOT):
