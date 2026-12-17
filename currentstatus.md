@@ -1,6 +1,6 @@
 # TNPSC AHO — Current Study Status
 
-Last updated: 2026-12-17T00:00:00+00:00 (UTC)
+Last updated: 2026-12-17T14:00:00+00:00 (UTC)
 
 ## 1. Student preparation overview
 
@@ -8,8 +8,8 @@ Last updated: 2026-12-17T00:00:00+00:00 (UTC)
 - Examination: TNPSC Assistant Horticultural Officer (AHO)
 - Standard: Diploma Standard; Code 432
 - Preparation day: 1
-- Overall preparation: 0.00%
-- Overall status: Not Started
+- Overall preparation: 0.76%
+- Overall status: In Progress
 
 ## 2. TNPSC Code 432 syllabus information
 
@@ -20,7 +20,7 @@ Last updated: 2026-12-17T00:00:00+00:00 (UTC)
 
 | Unit | Title | Status | Completed / total |
 |---|---|---|---:|
-| U01 | Basic Horticulture and Plant Propagation | Not Started | 0/21 |
+| U01 | Basic Horticulture and Plant Propagation | In Progress | 1/21 |
 | U02 | Soil and Fertility, Irrigation and Weed Management | Not Started | 0/14 |
 | U03 | Production Technology of Fruits and Vegetables | Not Started | 0/17 |
 | U04 | Production Technology of Flower Crops and Landscaping | Not Started | 0/12 |
@@ -35,7 +35,7 @@ Last updated: 2026-12-17T00:00:00+00:00 (UTC)
 
 | Topic ID | Unit | Topic | Status |
 |---|---|---|---|
-| U01-001 | U01 | Horticulture: definition, scope and importance | Not Started |
+| U01-001 | U01 | Horticulture: definition, scope and importance | Completed |
 | U01-002 | U01 | Division and classification of horticultural crops | Not Started |
 | U01-003 | U01 | Horticultural zones in India and Tamil Nadu | Not Started |
 | U01-004 | U01 | Cropping systems and precision farming | Not Started |
@@ -169,7 +169,7 @@ Last updated: 2026-12-17T00:00:00+00:00 (UTC)
 
 ## 5. Completed topics
 
-- None recorded.
+- U01-001 — Horticulture: definition, scope and importance (confirmed completed; MCQ test 5/5, 100%).
 
 ## 6. Partially completed topics
 
@@ -177,7 +177,6 @@ Last updated: 2026-12-17T00:00:00+00:00 (UTC)
 
 ## 7. Pending topics
 
-- U01-001 — Horticulture: definition, scope and importance
 - U01-002 — Division and classification of horticultural crops
 - U01-003 — Horticultural zones in India and Tamil Nadu
 - U01-004 — Cropping systems and precision farming
@@ -313,16 +312,16 @@ Last updated: 2026-12-17T00:00:00+00:00 (UTC)
 
 | Date | Session | Topic IDs | Activity | Notes |
 |---|---|---|---|---|
-| Unknown | Unknown | Unknown | No new-cycle study session recorded | Historical logs archived |
+| 2026-12-17 | Unit 1 study + 5-question MCQ test | U01-001 | Topic taught, test completed 5/5, and completion explicitly confirmed by student | First confirmed topic in new preparation cycle |
 
 ## 9. MCQ performance summary
 
-- Tests: 0
-- Questions: 0
-- Correct: 0
+- Tests: 1
+- Questions: 5
+- Correct: 5
 - Incorrect: 0
 - Unanswered: 0
-- Cumulative accuracy: 0.00%
+- Cumulative accuracy: 100.00%
 
 ## 10. Weak topics
 
@@ -342,6 +341,6 @@ Last updated: 2026-12-17T00:00:00+00:00 (UTC)
 ## Data integrity
 
 - Tracked syllabus topics: 131 across 10 units.
-- Completed: 0; In Progress: 0; Not Started: 131; completion: 0.00%.
+- Completed: 1; In Progress: 0; Not Started: 130; completion: 0.76%.
 - All topic states are initialized as pending; no historical completion is carried forward.
 - Historical records remain archived and the syllabus database is unchanged.
