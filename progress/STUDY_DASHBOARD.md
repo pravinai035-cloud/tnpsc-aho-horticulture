@@ -33,7 +33,7 @@
 - Correct: 0
 - Cumulative accuracy: 0.00%
 
-Historical MCQ results are preserved separately in `archive/2026-12-17-pre-reset/MCQ_HISTORY.csv` and excluded from new-cycle metrics.
+Historical aggregate scores do not identify weak topics.
 
 ## Validation
 
