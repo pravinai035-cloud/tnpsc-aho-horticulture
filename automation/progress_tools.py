@@ -36,7 +36,7 @@ def dashboard(root=ROOT):
  tests=read_csv(root/"progress/MCQ_HISTORY.csv");q=sum(int(x.get("question_count") or 0) for x in tests);c=sum(int(x.get("correct") or 0) for x in tests)
  lines=["# TNPSC AHO Study Dashboard","","> Generated: "+date.today().isoformat()+" | TNPSC Code 432","","## Overall syllabus status","", "- Tracked topics: "+str(total),"- Completed: "+str(counts["completed"]),"- In Progress: "+str(counts["partial"]),"- Not Started: "+str(counts["pending"]),"- Skipped (not counted complete): "+str(counts["skipped"]),"- Overall completion: {:.2f}%".format(100*counts["completed"]/total if total else 0),"","## Unit progress","","| Unit | Name | Completed | In Progress | Not Started | Skipped | Total |","|---|---|---:|---:|---:|---:|---:|"]
  for x in units:lines.append("| {} | {} | {} | {} | {} | {} | {} |".format(*x))
- lines += ["","## MCQ performance","","- Tests: "+str(len(tests)),"- Questions: "+str(q),"- Correct: "+str(c),"- Cumulative accuracy: {:.2f}%".format(100*c/q if q else 0),"","Historical aggregate scores do not identify weak topics.","","## Validation","","- Errors: "+str(len(errors)),"- Warnings: "+str(len(warnings))]
+ lines += ["","## MCQ performance","","- Tests: "+str(len(tests)),"- Questions: "+str(q),"- Correct: "+str(c),"- Cumulative accuracy: {:.2f}%".format(100*c/q if q else 0),"","Historical aggregate scores do not identify weak topics.","Archived historical MCQ scores are excluded from new-cycle metrics.","","## Validation","","- Errors: "+str(len(errors)),"- Warnings: "+str(len(warnings))]
  lines += ["- ERROR: "+x for x in errors]+["- WARNING: "+x for x in warnings]+[""]
  (root/"progress/STUDY_DASHBOARD.md").write_text("\n".join(lines),encoding="utf-8")
  return errors,warnings
