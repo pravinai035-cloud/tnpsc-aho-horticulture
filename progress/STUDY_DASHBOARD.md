@@ -34,6 +34,7 @@
 - Cumulative accuracy: 0.00%
 
 Historical aggregate scores do not identify weak topics.
+Archived historical MCQ scores are excluded from new-cycle metrics.
 
 ## Validation
 
