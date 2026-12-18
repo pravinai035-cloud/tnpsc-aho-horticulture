@@ -225,7 +225,7 @@ The archived historical result of **22/25 (88%)** is preserved separately and ex
 
 ### Automation status
 
-<**Known blocker — do not describe automatic sync as healthy until fixed and verified.**>
+**Known blocker — do not describe automatic sync as healthy until fixed and verified.**
 
 At the last inspection:
 - The only repository branch returned by GitHub was `main`.
