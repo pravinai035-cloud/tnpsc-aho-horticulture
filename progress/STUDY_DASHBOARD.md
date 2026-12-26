@@ -1,6 +1,6 @@
 # TNPSC AHO Study Dashboard
 
-> Generated: 2026-12-25 | TNPSC Code 432
+> Generated: 2026-12-26 | TNPSC Code 432
 
 ## Overall syllabus status
 
